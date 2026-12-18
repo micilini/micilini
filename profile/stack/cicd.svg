@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="32" viewBox="0 0 80 32" role="img">
+  <title>CI/CD</title>
+  <rect width="80" height="32" rx="8" fill="#182640"/>
+  <g transform="translate(9 7) scale(.75)" color="#91e4cc">
+    <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 10C9 7 8 6 6 6a6 6 0 0 0 0 12c4 0 7-12 12-12a6 6 0 1 1 0 12q-2 0-4-3" transform="translate(1.2 1.2) scale(.90)"/></g>
+  </g>
+  <text x="34" y="21" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f2f6ff" textLength="36" lengthAdjust="spacingAndGlyphs">CI/CD</text>
+</svg>

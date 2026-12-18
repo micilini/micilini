@@ -1,12 +1,21 @@
-<p align="center"><a href="https://micilini.com/"><picture><source media="(max-width: 680px)" srcset="profile/header-small.svg"><img src="profile/header.svg" width="100%" alt="William Lima · Senior Software Engineer · Founder of Micilini"></picture></a></p>
+<p align="center">
+  <a href="https://micilini.com/"><picture><source media="(max-width: 680px)" srcset="profile/header-small.svg"><img src="profile/header.svg" width="100%" alt="Micilini · Visit micilini.com or scan the QR code"></picture></a>
+</p>
 
 <p align="center">
   <a href="#projects"><b>Projects</b></a>&nbsp; · &nbsp;<a href="#games"><b>Games</b></a>&nbsp; · &nbsp;<a href="#learning-paths"><b>Learn</b></a>&nbsp; · &nbsp;<a href="https://www.linkedin.com/in/william-lima-dev/"><b>LinkedIn</b></a>
 </p>
 
-I’m based in Brazil and have spent over 15 years building web and desktop applications. Today I focus on backend systems and applied AI.
+**Micilini** is a software and education company. We build open-source tools for developers and creators, and we teach the programming techniques behind them.
 
-To understand how image compression works, I wrote [N.148i in C](https://github.com/micilini/n148), [tested it on 130 images](https://github.com/micilini/n148/blob/main/BENCHMARK.md) and [turned my notes into a series of lessons](https://micilini.com/conteudos/codecs).
+On [micilini.com](https://micilini.com/), our [learning journeys](#learning-paths) bring together free programming lessons in Portuguese. You can write your first C program, build an HTTP API in Go, or follow the development of an image codec from raw pixels to a working encoder. The source code is here on GitHub so you can run the examples, change them, and see what happens.
+
+<p align="center">
+  <a href="https://github.com/micilini?tab=repositories"><img src="profile/repositories.svg" height="29" alt="58 public repositories on GitHub"></a>
+  <a href="https://micilini.com/"><img src="profile/visits.svg" height="29" alt="10,000+ monthly visits to micilini.com"></a>
+  <a href="https://micilini.com/#conteudos"><img src="profile/journeys.svg" height="29" alt="13 learning journeys on micilini.com, including 2 planned"></a>
+  <a href="#projects"><img src="profile/products.svg" height="29" alt="15 products released on GitHub and Packagist"></a>
+</p>
 
 ## Projects
 
@@ -37,23 +46,27 @@ To understand how image compression works, I wrote [N.148i in C](https://github.
 
 ### Systems and command-line tools
 
-<p><a href="https://github.com/micilini/HobbyOS-UEFI"><img align="right" src="profile/source-mini.svg" width="116" alt="Source code · HobbyOS-UEFI"></a><a href="https://github.com/micilini/HobbyOS-UEFI"><img align="left" src="profile/hobbyos.png" width="40" alt=""></a><a href="https://github.com/micilini/HobbyOS-UEFI"><strong>HobbyOS UEFI</strong></a><br><span>A shell, text editor and disk tools written in C that run before the OS boots.</span></p>
+<p align="center">
+<a href="https://github.com/micilini/HobbyOS-UEFI"><picture><source media="(max-width: 680px)" srcset="profile/tools/hobbyos-uefi-sm.svg"><img src="profile/tools/hobbyos-uefi.svg" width="50%" alt="HobbyOS UEFI · C · UEFI · Use a shell, editor and disk tools before the operating system starts."></picture></a><a href="https://github.com/micilini/n148"><picture><source media="(max-width: 680px)" srcset="profile/tools/n148-sm.svg"><img src="profile/tools/n148.svg" width="50%" alt="N.148i · C · Image codec · Encode and decode N.148i images from the command line."></picture></a><br>
+<a href="https://github.com/micilini/HobbyOS-UEFI"><picture><source media="(max-width: 680px)" srcset="profile/source-sm.svg"><img src="profile/source.svg" width="25%" alt="Source code for HobbyOS UEFI"></picture></a><a href="https://github.com/micilini/HobbyOS-UEFI#-building--running"><picture><source media="(max-width: 680px)" srcset="profile/tools/guide-sm.svg"><img src="profile/tools/guide.svg" width="25%" alt="Build guide for HobbyOS UEFI"></picture></a><a href="https://github.com/micilini/n148"><picture><source media="(max-width: 680px)" srcset="profile/source-sm.svg"><img src="profile/source.svg" width="25%" alt="Source code for N.148i"></picture></a><a href="https://github.com/micilini/n148/releases"><picture><source media="(max-width: 680px)" srcset="profile/download-sm.svg"><img src="profile/download.svg" width="25%" alt="Download N.148i"></picture></a>
+</p>
 
-<p><a href="https://github.com/micilini/n148/releases"><img align="right" src="profile/download-mini.svg" width="116" alt="Download · n148"></a><a href="https://github.com/micilini/n148"><strong>N.148i</strong></a><br><span>An image codec in C with its own file format, encoder and decoder.</span></p>
-
-<p><a href="https://github.com/micilini/NessMuxer/releases"><img align="right" src="profile/download-mini.svg" width="116" alt="Download · NessMuxer"></a><a href="https://github.com/micilini/NessMuxer"><strong>NessMuxer</strong></a><br><span>A C API that encodes NV12 frames as H.264 or N.148 and writes MKV files.</span></p>
-
-<p><a href="https://github.com/micilini/KSVideoGenerator/releases"><img align="right" src="profile/download-mini.svg" width="116" alt="Download · KSVideoGenerator"></a><a href="https://github.com/micilini/KSVideoGenerator"><strong>KSVideoGenerator</strong></a><br><span>A .NET CLI that captures web animations in Chromium and exports MP4 with FFmpeg.</span></p>
+<p align="center">
+<a href="https://github.com/micilini/NessMuxer"><picture><source media="(max-width: 680px)" srcset="profile/tools/nessmuxer-sm.svg"><img src="profile/tools/nessmuxer.svg" width="50%" alt="NessMuxer · C · C++ · Matroska · Encode NV12 as H.264 or N.148 and write the video to an MKV file."></picture></a><a href="https://github.com/micilini/KSVideoGenerator"><picture><source media="(max-width: 680px)" srcset="profile/tools/ksvideogenerator-sm.svg"><img src="profile/tools/ksvideogenerator.svg" width="50%" alt="KSVideoGenerator · .NET CLI · FFmpeg · Capture web animations in Chromium and export them as MP4 videos."></picture></a><br>
+<a href="https://github.com/micilini/NessMuxer"><picture><source media="(max-width: 680px)" srcset="profile/source-sm.svg"><img src="profile/source.svg" width="25%" alt="Source code for NessMuxer"></picture></a><a href="https://github.com/micilini/NessMuxer/releases"><picture><source media="(max-width: 680px)" srcset="profile/download-sm.svg"><img src="profile/download.svg" width="25%" alt="Download NessMuxer"></picture></a><a href="https://github.com/micilini/KSVideoGenerator"><picture><source media="(max-width: 680px)" srcset="profile/source-sm.svg"><img src="profile/source.svg" width="25%" alt="Source code for KSVideoGenerator"></picture></a><a href="https://github.com/micilini/KSVideoGenerator/releases"><picture><source media="(max-width: 680px)" srcset="profile/download-sm.svg"><img src="profile/download.svg" width="25%" alt="Download KSVideoGenerator"></picture></a>
+</p>
 
 ### PHP libraries and document tools
 
-<p><a href="https://github.com/micilini/php-websockets"><img align="right" src="profile/source-mini.svg" width="116" alt="Source code · php-websockets"></a><a href="https://github.com/micilini/php-websockets"><strong>PHPSockets</strong></a><br><span>A native PHP WebSocket server with private rooms, chat and bot support.</span></p>
+<p align="center">
+<a href="https://github.com/micilini/php-websockets"><picture><source media="(max-width: 680px)" srcset="profile/tools/phpsockets-sm.svg"><img src="profile/tools/phpsockets.svg" width="50%" alt="PHPSockets · PHP · WebSockets · Build a real-time chat server with private rooms and support for bots."></picture></a><a href="https://github.com/micilini/video-stream"><picture><source media="(max-width: 680px)" srcset="profile/tools/videostream-sm.svg"><img src="profile/tools/videostream.svg" width="50%" alt="VideoStream · PHP · Laravel · Stream video with HTTP range requests so viewers can jump to any point."></picture></a><br>
+<a href="https://github.com/micilini/php-websockets"><picture><source media="(max-width: 680px)" srcset="profile/source-sm.svg"><img src="profile/source.svg" width="25%" alt="Source code for PHPSockets"></picture></a><a href="https://packagist.org/packages/micilini/php-websockets"><picture><source media="(max-width: 680px)" srcset="profile/tools/package-sm.svg"><img src="profile/tools/package.svg" width="25%" alt="Packagist page for PHPSockets"></picture></a><a href="https://github.com/micilini/video-stream"><picture><source media="(max-width: 680px)" srcset="profile/source-sm.svg"><img src="profile/source.svg" width="25%" alt="Source code for VideoStream"></picture></a><a href="https://packagist.org/packages/micilini/video-stream"><picture><source media="(max-width: 680px)" srcset="profile/tools/package-sm.svg"><img src="profile/tools/package.svg" width="25%" alt="Packagist page for VideoStream"></picture></a>
+</p>
 
-<p><a href="https://github.com/micilini/video-stream"><img align="right" src="profile/source-mini.svg" width="116" alt="Source code · video-stream"></a><a href="https://github.com/micilini/video-stream"><strong>VideoStream</strong></a><br><span>Video streaming for PHP and Laravel with HTTP range requests and disk caching.</span></p>
-
-<p><a href="https://github.com/micilini/ExportAsPDF"><img align="right" src="profile/source-mini.svg" width="116" alt="Source code · ExportAsPDF"></a><a href="https://github.com/micilini/ExportAsPDF"><strong>ExportAsPDF</strong></a><br><span>A Python utility that renders structured JSON as a PDF with ReportLab.</span></p>
-
-<p><a href="https://github.com/micilini/ExportAsDoc"><img align="right" src="profile/source-mini.svg" width="116" alt="Source code · ExportAsDoc"></a><a href="https://github.com/micilini/ExportAsDoc"><strong>ExportAsDoc</strong></a><br><span>A Python utility that turns JSON into editable Word documents.</span></p>
+<p align="center">
+<a href="https://github.com/micilini/ExportAsPDF"><picture><source media="(max-width: 680px)" srcset="profile/tools/exportaspdf-sm.svg"><img src="profile/tools/exportaspdf.svg" width="50%" alt="ExportAsPDF · Python · ReportLab · Turn JSON into a PDF with formatted text, images, tables and code blocks."></picture></a><a href="https://github.com/micilini/ExportAsDoc"><picture><source media="(max-width: 680px)" srcset="profile/tools/exportasdoc-sm.svg"><img src="profile/tools/exportasdoc.svg" width="50%" alt="ExportAsDoc · Python · DOCX · Generate an editable Word document from structured JSON data."></picture></a><br>
+<a href="https://github.com/micilini/ExportAsPDF"><picture><source media="(max-width: 680px)" srcset="profile/source-sm.svg"><img src="profile/source.svg" width="25%" alt="Source code for ExportAsPDF"></picture></a><a href="https://github.com/micilini/ExportAsPDF#example-usage"><picture><source media="(max-width: 680px)" srcset="profile/tools/example-sm.svg"><img src="profile/tools/example.svg" width="25%" alt="Usage example for ExportAsPDF"></picture></a><a href="https://github.com/micilini/ExportAsDoc"><picture><source media="(max-width: 680px)" srcset="profile/source-sm.svg"><img src="profile/source.svg" width="25%" alt="Source code for ExportAsDoc"></picture></a><a href="https://github.com/micilini/ExportAsDoc#example-usage"><picture><source media="(max-width: 680px)" srcset="profile/tools/example-sm.svg"><img src="profile/tools/example.svg" width="25%" alt="Usage example for ExportAsDoc"></picture></a>
+</p>
 
 <details>
 <summary><strong>Earlier projects and experiments</strong></summary>
@@ -75,46 +88,31 @@ To understand how image compression works, I wrote [N.148i in C](https://github.
 
 ## Games
 
-**[NessBike 3D](https://www.youtube.com/watch?v=pn7Bd723a7k)** &nbsp; `Unity · Arduino`  
-I wired an exercise bike to an Arduino so I could pedal through a virtual Copacabana in Unity.
-
-**[Manga Fighter: The Museum](https://pt.linkedin.com/posts/william-lima-dev_gamedev-unity-engenhariareversa-activity-7511594499635335169-q8-8)** &nbsp; `Unity · Qwen`  
-I built a character SDK and 60 persistent bots for this Unity preservation project. Qwen generates their dialogue locally.
-
-**[Tom and Jerry in a House Trap](https://www.youtube.com/watch?v=X_9519sI484)** &nbsp; `Godot`  
-I recreated the chase and trap mechanics in Godot for this fan remake.
+<p align="center">
+<a href="https://www.youtube.com/watch?v=pn7Bd723a7k"><img src="profile/games/nessbike-3d.svg" width="50%" alt="NessBike 3D · Unity and Arduino · Pedal an exercise bike through a virtual Copacabana. Watch the demo on YouTube."></a><a href="https://pt.linkedin.com/posts/william-lima-dev_gamedev-unity-engenhariareversa-activity-7511594499635335169-q8-8"><img src="profile/games/manga-fighter.svg" width="50%" alt="Manga Fighter: The Museum · Unity and Qwen · I reverse-engineered the shooter to extract its assets and all its game logic. I built SDKs and 60 persistent bots. Qwen generates their dialogue locally. View the project on LinkedIn."></a>
+</p>
 
 ## Learning paths
 
-I publish free, step-by-step programming lessons in Brazilian Portuguese on [Micilini](https://micilini.com/#conteudos).
+All [lessons](https://micilini.com/#conteudos) are free and in Brazilian Portuguese. Follow the codec series with the [N.148i source code](https://github.com/micilini/n148) and [130-image benchmark](https://github.com/micilini/n148/blob/main/BENCHMARK.md).
 
-<p><a href="https://micilini.com/conteudos/lang-c"><img align="left" src="profile/paths/lang-c.svg" width="38" alt=""><strong>C</strong></a><br>Set up a compiler, write your first C program and print to the terminal.</p>
+<p align="center">
+<a href="https://micilini.com/conteudos/codecs"><img src="profile/paths/codecs.svg" width="100%" alt="Image and Video Codecs · Start with RGB pixels and build an image codec in C. Compare N.148i with JPEG and WebP."></a>
+</p>
 
-<p><a href="https://micilini.com/conteudos/codecs"><img align="left" src="profile/paths/codecs.svg" width="38" alt=""><strong>Image and Video Codecs</strong></a><br>Build and benchmark N.148i, starting with pixels and color spaces.</p>
-
-<p><a href="https://micilini.com/conteudos/golang"><img align="left" src="profile/paths/golang.svg" width="38" alt=""><strong>Go</strong></a><br>Write concurrent programs, build HTTP APIs and test them.</p>
-
-<p><a href="https://micilini.com/conteudos/nodejs"><img align="left" src="profile/paths/nodejs.svg" width="38" alt=""><strong>Node.js</strong></a><br>Build an Express API with database access, authentication and unit tests.</p>
-
-<p><a href="https://micilini.com/conteudos/php"><img align="left" src="profile/paths/php.svg" width="38" alt=""><strong>PHP</strong></a><br>Work with Laravel routes, views, configuration and database migrations.</p>
-
-<p><a href="https://micilini.com/conteudos/javascript"><img align="left" src="profile/paths/javascript.svg" width="38" alt=""><strong>JavaScript</strong></a><br>Use functions, objects and asynchronous requests to work with JSON.</p>
-
-<p><a href="https://micilini.com/conteudos/typescript"><img align="left" src="profile/paths/typescript.svg" width="38" alt=""><strong>TypeScript</strong></a><br>Model data with interfaces and unions, then narrow types safely.</p>
-
-<p><a href="https://micilini.com/conteudos/reactjs"><img align="left" src="profile/paths/reactjs.svg" width="38" alt=""><strong>React</strong></a><br>Build components in JavaScript, manage state with Redux and add TypeScript.</p>
-
-<p><a href="https://micilini.com/conteudos/wordpress"><img align="left" src="profile/paths/wordpress.svg" width="38" alt=""><strong>WordPress</strong></a><br>Create a custom theme with templates, menus and Customizer controls.</p>
-
-<p><a href="https://micilini.com/conteudos/android"><img align="left" src="profile/paths/android.svg" width="38" alt=""><strong>Android with Kotlin</strong></a><br>Explore null safety, classes, functions and collections in Kotlin.</p>
-
-<p><a href="https://micilini.com/conteudos/git-github"><img align="left" src="profile/paths/git-github.svg" width="38" alt=""><strong>Git and GitHub</strong></a><br>Use branches, forks, rebases and stashes in a shared repository.</p>
+<p align="center">
+<a href="https://micilini.com/conteudos/lang-c"><img src="profile/paths/lang-c.svg" width="50%" alt="C · Set up a compiler and run your first C program."></a><a href="https://micilini.com/conteudos/golang"><img src="profile/paths/golang.svg" width="50%" alt="Go · Write concurrent Go code and test your own HTTP API."></a><br>
+<a href="https://micilini.com/conteudos/javascript"><img src="profile/paths/javascript.svg" width="50%" alt="JavaScript · Fetch JSON and update a page without reloading it."></a><a href="https://micilini.com/conteudos/typescript"><img src="profile/paths/typescript.svg" width="50%" alt="TypeScript · Describe data with interfaces and narrow union types safely."></a><br>
+<a href="https://micilini.com/conteudos/nodejs"><img src="profile/paths/nodejs.svg" width="50%" alt="Node.js · Build an Express API with a database and authentication."></a><a href="https://micilini.com/conteudos/php"><img src="profile/paths/php.svg" width="50%" alt="PHP · Use Laravel routes, views and database migrations."></a><br>
+<a href="https://micilini.com/conteudos/reactjs"><img src="profile/paths/reactjs.svg" width="50%" alt="React · Build components with hooks and manage state with Redux."></a><a href="https://micilini.com/conteudos/wordpress"><img src="profile/paths/wordpress.svg" width="50%" alt="WordPress · Create a theme with custom menus and page templates."></a><br>
+<a href="https://micilini.com/conteudos/android"><img src="profile/paths/android.svg" width="50%" alt="Android with Kotlin · Explore null safety, classes and collections in Kotlin."></a><a href="https://micilini.com/conteudos/git-github"><img src="profile/paths/git-github.svg" width="50%" alt="Git and GitHub · Work across branches, rebase commits and stash changes."></a>
+</p>
 
 ### Planned
 
-<p><a href="https://micilini.com/conteudos/arquitetura-de-software"><img align="left" src="profile/paths/arquitetura-de-software.svg" width="38" alt=""><strong>Software Architecture</strong></a><br>Apply design principles to systems that need to scale.</p>
-
-<p><a href="https://micilini.com/conteudos/nestjs"><img align="left" src="profile/paths/nestjs.svg" width="38" alt=""><strong>NestJS</strong></a><br>Structure a Node.js backend with the NestJS framework.</p>
+<p align="center">
+<a href="https://micilini.com/conteudos/arquitetura-de-software"><img src="profile/paths/arquitetura-de-software.svg" width="50%" alt="Software Architecture · Design software that can grow as more people use it."></a><a href="https://micilini.com/conteudos/nestjs"><img src="profile/paths/nestjs.svg" width="50%" alt="NestJS · Split a Node.js backend into modules and controllers."></a>
+</p>
 
 <details>
 <summary><strong>Companion code and Android examples</strong></summary>
@@ -139,6 +137,72 @@ Other test repositories include [symmetrical-adventure](https://github.com/micil
 My forks include [Puppeteer](https://github.com/micilini/puppeteer-micilini) for browser automation and [Wappalyzer](https://github.com/micilini/Wappalyzer) for identifying web technologies.
 
 </details>
+
+## Meet the developer
+
+<a href="https://www.linkedin.com/in/william-lima-dev/"><img align="left" src="profile/william-lima.svg" width="120" alt="William Lima’s GitHub avatar"></a>
+
+I’m **[William Lima](https://www.linkedin.com/in/william-lima-dev/)**, a senior full-stack software engineer and the founder of Micilini. I started programming at 12 and have spent over 15 years building web, mobile, and desktop applications.
+
+I build React interfaces, backend services, and AI tools that run locally. I also work on **low-level R&D in C, C++, and assembly**. In my codec projects, I use SIMD instructions to process several pixel values at once. I share what I learn in [Micilini’s programming lessons](#learning-paths).<br clear="left">
+
+<p>
+  <strong>Languages</strong><br>
+  <img src="profile/languages/c.svg" alt="C">
+  <img src="profile/languages/cplusplus.svg" alt="C++">
+  <img src="profile/languages/csharp.svg" alt="C#">
+  <img src="profile/languages/go.svg" alt="Go">
+  <img src="profile/languages/python.svg" alt="Python">
+  <img src="profile/languages/php.svg" alt="PHP">
+  <img src="profile/languages/javascript.svg" alt="JavaScript">
+  <img src="profile/languages/typescript.svg" alt="TypeScript">
+  <img src="profile/languages/kotlin.svg" alt="Kotlin">
+  <img src="profile/languages/assembly.svg" alt="Assembly">
+</p>
+
+<p>
+  <strong>Backend</strong><br>
+  <img src="profile/stack/dotnet.svg" alt=".NET">
+  <img src="profile/stack/nodejs.svg" alt="Node.js">
+  <img src="profile/stack/nestjs.svg" alt="NestJS">
+  <img src="profile/stack/laravel.svg" alt="Laravel">
+  <img src="profile/stack/rest.svg" alt="REST APIs">
+  <img src="profile/stack/microservices.svg" alt="Microservices">
+</p>
+
+<p>
+  <strong>Frontend</strong><br>
+  <img src="profile/stack/react.svg" alt="React">
+  <img src="profile/stack/angular.svg" alt="Angular">
+  <img src="profile/stack/tailwind.svg" alt="Tailwind CSS">
+  <img src="profile/stack/bootstrap.svg" alt="Bootstrap">
+  <img src="profile/stack/webview2.svg" alt="WebView2">
+</p>
+
+<p>
+  <strong>AI</strong><br>
+  <img src="profile/stack/llms.svg" alt="LLMs">
+  <img src="profile/stack/rag.svg" alt="RAG">
+  <img src="profile/stack/mlnet.svg" alt="ML.NET">
+  <img src="profile/stack/onnx.svg" alt="ONNX Runtime">
+</p>
+
+<p>
+  <strong>Infrastructure</strong><br>
+  <img src="profile/stack/aws.svg" alt="AWS">
+  <img src="profile/stack/docker.svg" alt="Docker">
+  <img src="profile/stack/linux.svg" alt="Linux">
+  <img src="profile/stack/cicd.svg" alt="CI/CD">
+</p>
+
+<p>
+  <strong>Data</strong><br>
+  <img src="profile/stack/postgresql.svg" alt="PostgreSQL">
+  <img src="profile/stack/mysql.svg" alt="MySQL">
+  <img src="profile/stack/mongodb.svg" alt="MongoDB">
+  <img src="profile/stack/sqlite.svg" alt="SQLite">
+  <img src="profile/languages/sql.svg" alt="SQL">
+</p>
 
 ---
 

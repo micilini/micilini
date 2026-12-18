@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="32" viewBox="0 0 82 32" role="img">
+  <title>Kotlin</title>
+  <rect width="82" height="32" rx="8" fill="#182640"/>
+  <g transform="translate(9 7) scale(.75)" color="#cd9dff">
+    <path fill="currentColor" d="M24 24H0V0h24L12 12Z"/>
+  </g>
+  <text x="34" y="21" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f2f6ff" textLength="38" lengthAdjust="spacingAndGlyphs">Kotlin</text>
+</svg>

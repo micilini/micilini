@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 185 32" width="185" height="32" role="img">
+  <title>15 products released on GitHub and Packagist</title>
+  <rect width="185" height="32" rx="9" fill="#182640"/>
+  <path fill="#b9a3ff" d="M144 0h32a9 9 0 0 1 9 9v14a9 9 0 0 1-9 9h-32Z"/>
+  <path d="m17 8 7 4v8l-7 4-7-4v-8zM10 12l7 4 7-4m-7 4v8m-3.5-14 7 4" fill="none" stroke="#c6afff" stroke-width="1.5" stroke-linejoin="round"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-weight="600">
+    <text x="31" y="20.5" fill="#edf3ff" font-size="12" textLength="101" lengthAdjust="spacingAndGlyphs">Products released</text>
+    <text x="164.5" y="21" text-anchor="middle" fill="#151d31" font-size="14" font-weight="700">15</text>
+  </g>
+</svg>

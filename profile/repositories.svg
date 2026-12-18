@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 32" width="140" height="32" role="img">
+  <title>58 public repositories on GitHub</title>
+  <rect width="140" height="32" rx="9" fill="#182640"/>
+  <path fill="#2961e6" d="M104 0h27a9 9 0 0 1 9 9v14a9 9 0 0 1-9 9h-27Z"/>
+  <g fill="none" stroke="#98c6ff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M11 21V11a2 2 0 0 1 2-2h10v11H13a2 2 0 0 0 0 4h1m7 0h2v-4M15 9v6l2-1.5 2 1.5V9"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-weight="600">
+    <text x="30" y="20.5" fill="#edf3ff" font-size="12" textLength="66" lengthAdjust="spacingAndGlyphs">Public repos</text>
+    <text x="122" y="21" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">58</text>
+  </g>
+</svg>

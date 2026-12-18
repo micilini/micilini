@@ -1,5 +1,41 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 300 300">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 155" width="480" height="155" role="img">
+  <title>Software Architecture · Planned · Design software that can grow as more people use it.</title>
+  <style>
+    .compact { display: none }
+    @media (max-width: 300px) {
+      .wide { display: none }
+      .compact { display: inline }
+    }
+  </style>
+  <defs>
+    <radialGradient id="glow" cx="1" cy="0" r=".87">
+      <stop stop-color="#f3b375" stop-opacity=".11"/>
+      <stop offset="1" stop-color="#f3b375" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="5" width="464" height="145" rx="22" fill="#121b2e"/>
+  <rect x="8" y="5" width="464" height="145" rx="22" fill="url(#glow)"/>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <g class="wide">
+      <text x="128" y="56" font-size="24" font-weight="700" letter-spacing="-.6" fill="#f5f8ff">Software Architecture</text>
+      <text font-size="21" fill="#dbe5f8">
+        <tspan x="128" y="92">Design software that can grow</tspan>
+        <tspan x="128" y="118">as more people use it.</tspan>
+      </text>
+      <path d="M431 42l12-12m-11 0h11v11" fill="none" stroke="#b9c5df" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g class="compact">
+      <text font-size="39" font-weight="700" letter-spacing="-.7" fill="#f5f8ff">
+        <tspan x="128" y="52">Software</tspan>
+        <tspan x="128" y="90">Architecture</tspan>
+      </text>
+      <text font-size="31" fill="#b9c5df">
+        <tspan x="128" y="128">Scalable systems</tspan>
+      </text>
+    </g>
+  </g>
+  <g transform="translate(31 39.5)">
+<svg width="76" height="76" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 300 300">
   <defs>
     <style>
       .cls-1 {
@@ -263,5 +299,7 @@
         </g>
       </g>
     </g>
+  </g>
+</svg>
   </g>
 </svg>

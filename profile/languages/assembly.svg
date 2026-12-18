@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="103" height="32" viewBox="0 0 103 32" role="img">
+  <title>Assembly</title>
+  <rect width="103" height="32" rx="8" fill="#182640"/>
+  <g transform="translate(9 7) scale(.75)" color="#96c8ff">
+    <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3m6-3v3m-6 14v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></g>
+  </g>
+  <text x="34" y="21" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f2f6ff" textLength="59" lengthAdjust="spacingAndGlyphs">Assembly</text>
+</svg>

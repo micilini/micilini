@@ -1,5 +1,41 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg id="Camada_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 300 300">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 155" width="480" height="155" role="img">
+  <title>C · Set up a compiler and run your first C program.</title>
+  <style>
+    .compact { display: none }
+    @media (max-width: 300px) {
+      .wide { display: none }
+      .compact { display: inline }
+    }
+  </style>
+  <defs>
+    <radialGradient id="glow" cx="1" cy="0" r=".87">
+      <stop stop-color="#7cb9ff" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#7cb9ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="5" width="464" height="145" rx="22" fill="#121b2e"/>
+  <rect x="8" y="5" width="464" height="145" rx="22" fill="url(#glow)"/>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <g class="wide">
+      <text x="128" y="56" font-size="27" font-weight="700" letter-spacing="-.6" fill="#f5f8ff">C</text>
+      <text font-size="21" fill="#dbe5f8">
+        <tspan x="128" y="92">Set up a compiler and run</tspan>
+        <tspan x="128" y="118">your first C program.</tspan>
+      </text>
+      <path d="M431 42l12-12m-11 0h11v11" fill="none" stroke="#7cb9ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g class="compact">
+      <text font-size="39" font-weight="700" letter-spacing="-.7" fill="#f5f8ff">
+        <tspan x="128" y="52">C</tspan>
+      </text>
+      <text font-size="31" fill="#dbe5f8">
+        <tspan x="128" y="91">Compile and run</tspan>
+        <tspan x="128" y="126">your first program.</tspan>
+      </text>
+    </g>
+  </g>
+  <g transform="translate(31 39.5)">
+<svg width="76" height="76" id="Camada_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 300 300">
   <!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84)  -->
   <defs>
     <style>
@@ -38,5 +74,7 @@
     <path id="path4" class="st2" d="M56.99,201.76c-1.32-1.77-1.51-3.45-1.51-5.72v-93.32c0-3.77,2.07-7.25,5.44-9.13,16.63-9.31,66.69-37.35,83.32-46.66,3.37-1.89,7.93-1.85,11.3.04,16.63,9.31,66.51,37.1,83.14,46.41,1.35.76,2.37,1.67,3.29,2.87L56.99,201.76Z"/>
     <path id="path6" class="st3" d="M150,80.36c38.44,0,69.65,31.2,69.65,69.64s-31.21,69.65-69.65,69.65-69.65-31.21-69.65-69.65S111.56,80.36,150,80.36ZM150,115.18c19.22,0,34.82,15.6,34.82,34.82s-15.6,34.82-34.82,34.82-34.82-15.6-34.82-34.82S130.78,115.18,150,115.18Z"/>
     <path id="path8" class="st4" d="M241.96,96.3c2.56,2.4,2.51,6.02,2.51,8.87,0,18.88-.15,72.58.05,91.46.02,1.97-.63,4.04-1.61,5.61l-94.93-52.24L241.96,96.3Z"/>
+  </g>
+</svg>
   </g>
 </svg>

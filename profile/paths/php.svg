@@ -1,6 +1,41 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Generator: Adobe Illustrator 27.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
-<svg version="1.1" id="Camada_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 155" width="480" height="155" role="img">
+  <title>PHP · Use Laravel routes, views and database migrations.</title>
+  <style>
+    .compact { display: none }
+    @media (max-width: 300px) {
+      .wide { display: none }
+      .compact { display: inline }
+    }
+  </style>
+  <defs>
+    <radialGradient id="glow" cx="1" cy="0" r=".87">
+      <stop stop-color="#bfafff" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#bfafff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="5" width="464" height="145" rx="22" fill="#121b2e"/>
+  <rect x="8" y="5" width="464" height="145" rx="22" fill="url(#glow)"/>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <g class="wide">
+      <text x="128" y="56" font-size="27" font-weight="700" letter-spacing="-.6" fill="#f5f8ff">PHP</text>
+      <text font-size="21" fill="#dbe5f8">
+        <tspan x="128" y="92">Use Laravel routes, views</tspan>
+        <tspan x="128" y="118">and database migrations.</tspan>
+      </text>
+      <path d="M431 42l12-12m-11 0h11v11" fill="none" stroke="#bfafff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g class="compact">
+      <text font-size="39" font-weight="700" letter-spacing="-.7" fill="#f5f8ff">
+        <tspan x="128" y="52">PHP</tspan>
+      </text>
+      <text font-size="31" fill="#dbe5f8">
+        <tspan x="128" y="91">Use Laravel routes</tspan>
+        <tspan x="128" y="126">and migrations.</tspan>
+      </text>
+    </g>
+  </g>
+  <g transform="translate(27.5 36)">
+<svg width="83" height="83" version="1.1" id="Camada_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
 	 viewBox="0 0 200 200" style="enable-background:new 0 0 200 200;" xml:space="preserve">
 <style type="text/css">
 	.st0{clip-path:url(#SVGID_00000115475200949156399310000015917582641936937390_);}
@@ -517,4 +552,6 @@
 		c-0.3,0.3-0.4,0.7-0.2,1.1c1.2,1.5,2.9,2.3,4.7,2.1c1.8-0.2,3.3-1.4,4.1-3.3c0.2-0.4,0-0.8-0.4-1C73.9,194.2,73.4,194.4,73.2,194.7
 		"/>
 </g>
+</svg>
+  </g>
 </svg>

@@ -1,6 +1,41 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Generator: Adobe Illustrator 26.1.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
-<svg version="1.1" id="Camada_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 155" width="480" height="155" role="img">
+  <title>WordPress · Create a theme with custom menus and page templates.</title>
+  <style>
+    .compact { display: none }
+    @media (max-width: 300px) {
+      .wide { display: none }
+      .compact { display: inline }
+    }
+  </style>
+  <defs>
+    <radialGradient id="glow" cx="1" cy="0" r=".87">
+      <stop stop-color="#95bfff" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#95bfff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="5" width="464" height="145" rx="22" fill="#121b2e"/>
+  <rect x="8" y="5" width="464" height="145" rx="22" fill="url(#glow)"/>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <g class="wide">
+      <text x="128" y="56" font-size="27" font-weight="700" letter-spacing="-.6" fill="#f5f8ff">WordPress</text>
+      <text font-size="21" fill="#dbe5f8">
+        <tspan x="128" y="92">Create a theme with custom</tspan>
+        <tspan x="128" y="118">menus and page templates.</tspan>
+      </text>
+      <path d="M431 42l12-12m-11 0h11v11" fill="none" stroke="#95bfff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g class="compact">
+      <text font-size="39" font-weight="700" letter-spacing="-.7" fill="#f5f8ff">
+        <tspan x="128" y="52">WordPress</tspan>
+      </text>
+      <text font-size="31" fill="#dbe5f8">
+        <tspan x="128" y="91">Build a custom</tspan>
+        <tspan x="128" y="126">WordPress theme.</tspan>
+      </text>
+    </g>
+  </g>
+  <g transform="translate(27.5 36)">
+<svg width="83" height="83" version="1.1" id="Camada_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
 	 viewBox="0 0 200 200" style="enable-background:new 0 0 200 200;" xml:space="preserve">
 <style type="text/css">
 	.st0{clip-path:url(#SVGID_00000157288968329248001160000017786550136496413868_);}
@@ -48,4 +83,6 @@
 		 M100,168.7c-37.9,0-68.7-30.8-68.7-68.7c0-37.9,30.8-68.7,68.7-68.7c37.9,0,68.7,30.8,68.7,68.7
 		C168.7,137.9,137.9,168.7,100,168.7z"/>
 </g>
+</svg>
+  </g>
 </svg>

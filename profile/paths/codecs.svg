@@ -1,5 +1,54 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg id="Camada_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 300 300">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 178" width="960" height="178" role="img">
+  <title>Image and Video Codecs · Start with RGB pixels and build an image codec in C. Compare N.148i with JPEG and WebP.</title>
+  <style>
+    .compact { display: none }
+    @media (max-width: 600px) {
+      .wide { display: none }
+      .compact { display: inline }
+    }
+  </style>
+  <defs>
+    <linearGradient id="panel">
+      <stop stop-color="#121b2e"/>
+      <stop offset=".57" stop-color="#1d2845"/>
+      <stop offset="1" stop-color="#463042"/>
+    </linearGradient>
+    <pattern id="matrix" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" rx="2" fill="#141e33" fill-opacity=".52"/>
+    </pattern>
+    <linearGradient id="pixels" x2="0" y2="1">
+      <stop stop-color="#f39972"/>
+      <stop offset=".4" stop-color="#c65c6e"/>
+      <stop offset="1" stop-color="#4a5597"/>
+    </linearGradient>
+    <clipPath id="panel-clip"><rect x="8" y="5" width="944" height="168" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#panel-clip)">
+    <rect width="960" height="178" fill="url(#panel)"/>
+    <g class="wide">
+      <path fill="url(#pixels)" d="M720 180v-40h40V80h40V40h60V0h120v180Z"/>
+      <path fill="url(#matrix)" d="M720 180v-40h40V80h40V40h60V0h120v180Z"/>
+      <path fill="#ffba85" d="M740 40h16v16h-16zM800 20h16v16h-16zM860 80h16v16h-16zM840 100h16v16h-16z"/>
+      <path fill="#a96c8f" d="M680 120h16v16h-16zM720 80h16v16h-16zM780 60h16v16h-16zM740 100h16v16h-16z"/>
+    </g>
+  </g>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <g class="wide">
+      <text x="158" y="44" fill="#ff997a" font-size="16" font-weight="700" letter-spacing="2">FEATURED PATH</text>
+      <text x="157" y="81" fill="#f5f8ff" font-size="32" font-weight="700" letter-spacing="-.7">Image and Video Codecs</text>
+      <text font-size="21" fill="#dbe5f8">
+        <tspan x="158" y="116">Start with RGB pixels and build an image codec</tspan>
+        <tspan x="158" y="142">in C. Compare N.148i with JPEG and WebP.</tspan>
+      </text>
+    </g>
+    <g class="compact">
+      <text x="158" y="51" fill="#ff997a" font-size="24" font-weight="700" letter-spacing="2">FEATURED PATH</text>
+      <text x="157" y="99" fill="#f5f8ff" font-size="42" font-weight="700" letter-spacing="-.8">Image and Video Codecs</text>
+      <text x="158" y="143" font-size="30" fill="#dbe5f8">Build a codec in C and compare it with JPEG.</text>
+    </g>
+  </g>
+  <g transform="translate(38 40)">
+<svg width="98" height="98" id="Camada_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 300 300">
   <!-- Generator: Adobe Illustrator 30.3.0, SVG Export Plug-In . SVG Version: 2.1.3 Build 182)  -->
   <defs>
     <style>
@@ -82,5 +131,7 @@
     <path class="st8" d="M239.3,197.4c.2,5.9.2,11.9,0,18.1,0,7.5-6.5,12.7-13.4,14.1H73.7c-6.8-1.4-13.2-6.2-13.4-13.6v-18.5h178.9ZM102.6,218.3v-10.5s-31.8,0-31.8,0v5.6c0,2.5,2.3,4.8,5,4.8h26.8ZM144.6,218.3v-10.5s-31.5,0-31.5,0v10.5s31.5,0,31.5,0ZM186.5,218.3v-10.5s-31.5,0-31.5,0v10.5s31.5,0,31.5,0ZM228.7,213.3v-5.4s-31.7,0-31.7,0v10.5s26.8-.1,26.8-.1c2.7,0,4.9-2.4,4.9-5Z"/>
     <path class="st2" d="M176,150.3l-.2.7c-17.2,0-34.5-.1-51.7-.2l-.4-.7v-31.4c0-2.2,1.3-3.9,2.9-4.7s3.8-.8,5.5.5l41.9,31.4c1.5,1.1,2.1,2.6,2.1,4.4Z"/>
     <path class="st4" d="M176,150.3c0,1.5-.6,3-1.9,4l-41.9,31.4c-1.8,1.3-3.8,1.6-5.8.6s-2.9-2.3-2.9-4.4v-31.8s52.4.2,52.4.2Z"/>
+  </g>
+</svg>
   </g>
 </svg>

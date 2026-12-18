@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 302" width="480" height="302" role="img">
+  <title>NessMuxer · C · C++ · Matroska · Encode NV12 as H.264 or N.148 and write the video to an MKV file.</title>
+  <defs>
+    <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="451" cy="0" r="267" gradientTransform="scale(1 .66)">
+      <stop stop-color="#85beff" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#85beff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect x="8" y="5" width="464" height="292" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="480" height="302" fill="#121b2e"/>
+    <rect width="480" height="302" fill="url(#glow)"/>
+    <path fill="none" stroke="#85beff" opacity=".16" d="
+      M308 -6 Q390 29 488 39
+      M317 -6 Q395 31 488 47
+      M326 -6 Q400 33 488 55
+      M335 -6 Q405 35 488 63
+      M344 -6 Q410 37 488 71
+      M353 -6 Q415 39 488 79
+      M362 -6 Q420 41 488 87
+      M371 -6 Q425 43 488 95
+      M380 -6 Q430 45 488 103
+      M389 -6 Q435 47 488 111
+      M398 -6 Q440 49 488 119"/>
+  </g>
+  <rect x="30" y="34" width="82" height="82" rx="23" fill="#85beff" fill-opacity=".13"/>
+  <g transform="translate(47 51) scale(2)" color="#85beff" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m12 2 10 5-10 5L2 7zM2 12l10 5 10-5M2 17l10 5 10-5"/>
+  </g>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="130" y="69" font-size="40" font-weight="700" letter-spacing="-.8" fill="#f5f8ff">NessMuxer</text>
+    <text x="130" y="108" font-size="26" font-weight="700" fill="#85beff">C · C++ · Matroska</text>
+    <text font-size="31" fill="#dbe5f8">
+      <tspan x="34" y="168">Encode NV12 as H.264</tspan>
+      <tspan x="34" y="212">or N.148 and write the</tspan>
+      <tspan x="34" y="256">video to an MKV file.</tspan>
+    </text>
+  </g>
+</svg>

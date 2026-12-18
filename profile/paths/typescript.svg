@@ -1,5 +1,41 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg id="Camada_1" data-name="Camada 1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 300 300">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 155" width="480" height="155" role="img">
+  <title>TypeScript · Describe data with interfaces and narrow union types safely.</title>
+  <style>
+    .compact { display: none }
+    @media (max-width: 300px) {
+      .wide { display: none }
+      .compact { display: inline }
+    }
+  </style>
+  <defs>
+    <radialGradient id="glow" cx="1" cy="0" r=".87">
+      <stop stop-color="#6db2ff" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#6db2ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="5" width="464" height="145" rx="22" fill="#121b2e"/>
+  <rect x="8" y="5" width="464" height="145" rx="22" fill="url(#glow)"/>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <g class="wide">
+      <text x="128" y="56" font-size="27" font-weight="700" letter-spacing="-.6" fill="#f5f8ff">TypeScript</text>
+      <text font-size="21" fill="#dbe5f8">
+        <tspan x="128" y="92">Describe data with interfaces</tspan>
+        <tspan x="128" y="118">and narrow union types safely.</tspan>
+      </text>
+      <path d="M431 42l12-12m-11 0h11v11" fill="none" stroke="#6db2ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g class="compact">
+      <text font-size="39" font-weight="700" letter-spacing="-.7" fill="#f5f8ff">
+        <tspan x="128" y="52">TypeScript</tspan>
+      </text>
+      <text font-size="31" fill="#dbe5f8">
+        <tspan x="128" y="91">Use interfaces</tspan>
+        <tspan x="128" y="126">and union types.</tspan>
+      </text>
+    </g>
+  </g>
+  <g transform="translate(31 39.5)">
+<svg width="76" height="76" id="Camada_1" data-name="Camada 1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 300 300">
   <defs>
     <style>
       .cls-1 {
@@ -17,4 +53,6 @@
   </defs>
   <circle class="cls-1" cx="150.5" cy="149.8" r="142"/>
   <path class="cls-2" d="M211.9,90.8c6.2,1.4,11.9,4.7,16.3,9.4,2.4,2.5,4.5,5.3,6.2,8.4,0,.3-11.2,7.9-18.1,12.2-.2.2-1.2-.9-2.4-2.6-2.5-4.4-7.2-7.1-12.2-7.3-7.9-.5-13,3.6-12.9,10.5,0,1.7.3,3.4,1.1,4.9,1.7,3.6,5,5.7,15.1,10.1,18.6,8,26.6,13.3,31.6,20.8,5.6,9.6,6.8,21.2,3,31.7-5.1,11.6-16.2,19.5-28.8,20.6-6.6.8-13.3.7-19.8-.2-10.1-1.7-19.3-6.5-26.5-13.8-2.7-3-5-6.4-6.8-10,.8-.6,1.6-1.1,2.4-1.5,1.2-.7,5.5-3.2,9.7-5.6l7.5-4.4,1.6,2.3c2.6,3.8,6,7,9.9,9.5,8,4.4,17.8,3.9,25.3-1.3,3.9-3.8,4.5-9.9,1.5-14.5-2-2.9-6.1-5.3-17.9-10.4-9.2-3.1-17.6-8.2-24.5-15-3.3-3.8-5.7-8.2-7.1-13-1-5.5-1.2-11.1-.5-16.6,2.8-13,13.5-22.9,26.7-24.7,6.6-.8,13.2-.6,19.7.6ZM150.8,101.6v10.6c0,0-33.8,0-33.8,0v96.2h-23.9v-96.2h-33.9v-10.5c0-3.6,0-7.2.3-10.7.1-.2,20.7-.2,45.7-.2h45.5c0,.1.1,10.7.1,10.7Z"/>
+</svg>
+  </g>
 </svg>
